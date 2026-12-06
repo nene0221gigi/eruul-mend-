@@ -743,7 +743,7 @@
         }
       }
 
-      function awardXP(index) {
+   >   function awardXP(index) {
         if (awardedChallenges[index]) return;
         awardedChallenges[index] = true;
         totalXP += 10;
@@ -836,4 +836,4 @@
       });
     </script>
   </body>
-</html>
+</html
